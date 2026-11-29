@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.3.7](https://github.com/komapotter/go-git-aico/compare/v0.3.6...v0.3.7) - 2026-11-29
+
+### Other Changes
+- actions.lock を導入する by @komapotter in https://github.com/komapotter/go-git-aico/pull/46
+- Bump Songmu/tagpr from 1.20.3 to 1.22.0 by @dependabot[bot] in https://github.com/komapotter/go-git-aico/pull/48
+
 ## [v0.3.6](https://github.com/komapotter/go-git-aico/compare/v0.3.5...v0.3.6) - 2026-11-28
 
 ### Other Changes
